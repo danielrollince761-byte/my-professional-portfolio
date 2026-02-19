@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My professional Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Font Awesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #1b1b1b;
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #0f172a;
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header h1 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+        
+
+        section {
+            padding: 100px 10%;
+            min-height: 100vh;
+        }
+
+        .hero {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+        }
+
+        .hero span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            margin: 20px 0;
+            max-width: 500px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #38bdf8;
+            color: #000;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #0ea5e9;
+        }
+
+        .about,
+        .projects,
+        .contact {
+            background: #1e293b;
+            border-radius: 10px;
+            margin-top: 40px;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+            box-shadow: #38bdf8 0px 12px 12px;
+        }
+
+        .project-card {
+            background: #0f172a;
+            padding: 20px;
+            border-radius: 10px;
+            transition: 0.3s;
+            box-shadow: #2563eb 0px 12px 12px;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            background: #334155;
+            box-shadow: #0ea5e9 0px 12px 12px;
+        }
+
+        .contact-section {
+            text-align: center;
+            padding: 100px 10%;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .social-icons a {
+            font-size: 28px;
+            padding: 20px;
+            border-radius: 50%;
+            background: #1e293b;
+            transition: 0.3s;
+            color: white;
+        }
+
+        .social-icons a:hover {
+            transform: scale(1.2);
+        }
+
+        /* Individual Brand Colors on Hover */
+
+        .whatsapp:hover {
+            background: #25D366;
+        }
+
+        .twitter:hover {
+            background: #35d4e9;
+        }
+
+        .instagram:hover {
+            background: #d35f11;
+        }
+
+        .tiktok:hover {
+            background: #4d505300;
+        }
+
+        .linkedin:hover {
+            background: #0077B5;
+        }
+
+        .github:hover {
+            background: #333;
+        }
+
+
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #0f172a;
+        }
+
+        @media(max-width:480px) {
+            .hero h2 {
+                font-size: 32px;
+            }
+        }
+
+        section#skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+            box-shadow: #2563eb 0px 12px 12px;
+        }
+
+        .social-links a {
+            display: inline-block;
+            margin: 10px;
+            padding: 10px 20px;
+            text-decoration: none;
+            color: white;
+            background: #0f172a;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            background: #2563eb;
+            transform: scale(1.05);
+            box-shadow: #0ea5e9;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>SAGE</h1>
+        <div class="menu-toggle" onclick="toggleMenu()">
+        </div>
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#about">ABOUT</a>
+            <a href="#projects">PROJECTS</a>
+            <a href="#connect">CONNECT</a>
+        </nav>
+    </header>
+    <section class="hero" id="home">
+        <div class="top-image">
+            <img src="Snapchat-1014925681.jpg" alt="profile picture" width="300" height="300" style="border-radius: 50%"
+                border="4px solid #38bdf8" display="block" margin="0 auto" object-fit="contain" ;>
+        </div>
+        <h2>Hi, I'm <span>Asaba Daniel Rollince</span></h2>
+        <p>An impact-driven Junior Full Stack Engineer.
+            <br>a problem-solver by day, creator by night. looking forward to turning all innovative ideas into digital
+            magic,
+            crafting experiences, building innovative tech solutions, magnetic vehicle systems, and modern digital
+            experiences.
+            i'm ready to design, code, impact and learn more strategies to better and improve the TECH industry.
+        </p>
+        <a href="#contact" class="btn">Hire Me</a>
+    </section>
+
+    <section class="about-section fade" id="about">
+        <h2><span>About Me</span></h2>
+        <div class="hero-image">
+            <img src="c:\Users\danie\Desktop\My Stuff\Pics\Snapchat-1802328916.jpg" alt="profile picture" width="400"
+                height="400" style="border-radius: 10%" border="4px solid #38bdf8" top-left="10px"
+                hero-image="fit-content" object-fit="contain" ;>
+        </div>
+        </div>
+        <div class="about-content">
+            <p>
+                I am a First year student AT THE CHUITECHMA UNIVERSITY IN BUEA.
+                I speak both English and French and i'm fully Bilingual. I have a strong passion for technology and
+                innovation, particularly in the Automotive and TECH industry with magnetic systems. I
+                am an Innovation-Focused software developer focused on building powerful, modern, and scalable
+                applications.
+                My interests include automotive innovation, magnetic systems, web development, startup creation, App
+                development, Game development, and Graphical Designing and creation.
+                <br><strong><br>Aside tech am Multihyphenate in making| part-time Forex Trader| Mechanic by skill|
+                    content creator by passion| full-time learner chasing tech dreams| student,creator,trader-Always
+                    levelling up with the grace of GOD.</strong>
+            </p>
+        </div>
+    </section>
+    <section class="about-stats">
+        <div class="about-stats">
+            <br>
+            <div class="project-card">
+                <br>
+                <h4>1+/2+</h4>
+                <p>Years of Experience in the tech industry/Forex industry</p>
+            </div>
+            <br>
+            <div class="project-card">
+                <br>
+                <h4>2+</h4>
+                <p>Projects Completed</p>
+            </div>
+            <br>
+            <div class="project-card">
+                <br>
+                <h4>100%</h4>
+                <p><span>clients satisfied</span></p>
+            </div>
+            <section id="skills">
+                <h2> My Skills</h2>
+                <br>
+                <div class="project-card">HTML</div>
+                <br>
+                <div class="project-card">CSS</div>
+                <br>
+                <div class="project-card">JAVASCRIPT</div>
+                <br>
+                <div class="project-card">UI/UX</div>
+                <br>
+                <div class="project-card">FLUTTER</div>
+                <br>
+                <div class="project-card">DATABASE</div>
+            </section>
+    </section>
+
+    <section class="fade" id="projects">
+        <h2> My Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>MAGNIX APP</h3>
+                <p>A magnetic automobile innovation platform focused on future Automobile technologies and development.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>DANIEL ROLLINCE'S SITE</h3>
+                <p>A technology innovation website presenting magnetic vehicle's advantages, uses and research.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Login Platform</h3>
+                <p>A secure authentication system built using modern web technologies.</p>
+            </div>
+        </div>
+    </section>
+    <section id="CONNECT" class="contact-section fade">
+        <h2>Let's Connect For Collaborations.</h2>
+        <div class="social-icons">
+            <a href="https://..../+237680462848" class="whatsapp" target="_blank">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="https://twitter.com/Danielrollince" class="twitter" target="_blank">
+                <i class="fab fa-twitter"></i>
+            </a>
+            <a href="https://tiktok.com/Danielrollince" class="tiktok" target="_blank">
+                <i class="fab fa-tiktok"></i>
+            </a>
+            <a href="https://linkedin.com/Danielrollince" class="linkedin" target="_blank">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/Danielrollince" class="github" target="_blank">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://instagram.com/Danielrollince" class="instagram" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+        </div>
+        </div>
+    </section>
+    <footer>
+        <p>© 2026 Daniel Rollince | All Rights Reserved</p>
+    </footer>
+    <script>
+
+
+
+
+    </script>
+    <script>
+        /* Typing Effect */
+        const text = "Asaba daniel Rollince";
+        let i = 0;
+        function typing() {
+            if (i < text.length) {
+                document.getElementById("typing").innerHTML += text.charAt(i);
+                i++;
+                setTimeout(typing, 100);
+            }
+        }
+        typing();
+
+        /* Smooth Scroll Button */
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+        }
+
+        /* Fade In On Scroll */
+        const faders = document.querySelectorAll('.fade');
+
+        window.addEventListener('scroll', () => {
+            faders.forEach(fade => {
+                const rect = fade.getBoundingClientRect();
+                if (rect.top < window.innerHeight - 100) {
+                    fade.classList.add('show');
+                }
+            });
+        });
+
+    </script>
+    <script>
+
+        /* Mobile Menu Toggle */
+        function toggleMenu() {
+            document.getElementById("nav-links").classList.toggle("active");
+        }
+    </script>
+
+</body>
+</html>     
